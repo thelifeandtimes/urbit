@@ -3500,6 +3500,15 @@
   ::
   =/  dysk  (conversion-desk u.u)
   ?:  ?=(%| -.dysk)  [%| p.dysk]
+  ::  what an agent published comes without its type: get it from the mark
+  ::
+  =/  vase
+    ?.  (~(nest ut p.vase) | %noun)  vase
+    =/  das  (rof [~ ~] /eyre %cb [our p.dysk da+now] /[mark])
+    ?.  ?=([~ ~ %dais *] das)  vase
+    =/  dais  !<(dais:clay q.u.u.das)
+    =/  res   (mule |.((vale:dais q.vase)))
+    ?:(?=(%| -.res) vase p.res)
   =/  ext  (fall ext %mime)
   =/  mym  (convert vase mark ext p.dysk)
   ?:  ?=(%| -.mym)  [%| p.mym]
